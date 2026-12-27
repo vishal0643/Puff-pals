@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Puff Pals: Cloud Clicker</title>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="scene"></div>
+<div id="logo"></div>
+<div id="quick"></div>
+<div id="say"></div>
+<div id="splash"><b>Puff Pals</b><span>Loading your cloud...</span></div>
+<header>
+  <div class="card"><b id="lvl"></b><div class="bar"><i id="xp"></i></div></div>
+  <div class="card money"><span data-ic="star"></span><b id="stars"></b><span data-ic="gem"></span><b id="gems"></b></div>
+  <button id="gear" class="card" aria-label="Settings">⚙️</button>
+</header>
+<div id="stats" class="card"></div>
+<div id="mile" class="card"><span id="mileText"></span><div class="bar"><i id="mileBar"></i></div></div>
+<button id="cam" class="card">View</button>
+<div id="actions">
+  <button id="feed" class="card"><span data-ic="feed"></span><small id="feedText"></small></button>
+  <button id="super" class="card gold"><span data-ic="super"></span><small id="superText"></small></button>
+</div>
+<section id="drawer" hidden></section>
+<nav></nav>
+<div id="toast"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script src="https://bridge.playgama.com/v2/stable/playgama-bridge.js"></script>
+<script src="scene.js"></script>
+<script src="game.js"></script>
+<script src="fun.js"></script>
+<script src="audio.js"></script>
+<script src="ui.js"></script>
+<script src="sdk.js"></script>
+</body>
+</html>
